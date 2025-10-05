@@ -8,6 +8,7 @@
 - [Rudresh Suryawanshi](https://github.com/Rudresh-11)
 - [Clement Zentz](https://github.com/clement-zentz)
 - [Fred](https://github.com/kipkemoifred)
+- [Infia Helen](https://github.com/Infia-16)
 - [Sahil Gurjar][https://github.com/SG2407]
 - [Prince Yadav](https://github.com/warrior-hub)
 - [Kyra (kyrazzx)](https://github.com/kyrazzx)
